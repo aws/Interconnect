@@ -420,7 +420,7 @@ EncryptionParameters:
         payload with the provided public key. Values may be added in future
         versions of this specification; clients should tolerate unknown values.
       type: string
-      enum: [RSA-OAEP-256]
+      x-extensible-enum: [RSA-OAEP-256]
       example: "RSA-OAEP-256"
     keyFormat:
       description: |-
@@ -429,5 +429,5 @@ EncryptionParameters:
         Values may be added in future versions of this specification; clients
         should tolerate unknown values.
       type: string
-      enum: [SPKI]
+      x-extensible-enum: [SPKI]
       example: "SPKI"
